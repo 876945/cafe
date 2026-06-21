@@ -3,10 +3,10 @@
  * Database connection
  * Update these 4 lines with your own MySQL credentials.
  */
-$DB_HOST = 'sql207.infinityfree.com';
-$DB_NAME = 'if0_41926541_cafe_db';
-$DB_USER = 'if0_41926541';
-$DB_PASS = 'saugat12343';
+$DB_HOST = '####';
+$DB_NAME = '####';
+$DB_USER = '####';
+$DB_PASS = '####';
 
 try {
     $pdo = new PDO(
